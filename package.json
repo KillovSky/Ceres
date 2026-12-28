@@ -1,17 +1,17 @@
 {
   "name": "ceres",
-  "version": "1.0.0",
-  "build_date": "04-08-2024",
+  "version": "2.0.0",
+  "build_date": "27-12-2026",
   "build_name": "rabbit",
   "private": true,
-  "description": "O Projeto Ceres é um plugin opcional em Golang para o Projeto Íris, que possibilita a implementação de diversas funcionalidades em Golang, incluindo a compilação de códigos. Com isso, o Ceres pode eliminar a necessidade de modificar o código principal do Íris ou de aprender Node.js (JavaScript) para realizar alterações.",
-  "main": "go.main",
+  "description": "Plugin em Go para a Iris 2.0: recebe mensagens por Socket.IO e usa os recursos da Iris pela API REST.",
+  "main": "main.go",
   "scripts": {
-    "start": "go run main.go",
-    "install": "go mod tidy"
+    "start": "go run .",
+    "setup": "go mod download"
   },
   "author": "KillovSky",
-  "documentation": "https://github.com/KillovSky/Ceres/wiki",
+  "documentation": "https://github.com/KillovSky/Ceres/tree/main/docs",
   "homepage": "https://github.com/KillovSky/Ceres",
   "repository": {
     "type": "git",
@@ -39,6 +39,6 @@
   ],
   "devDependencies": {},
   "directories": {
-    "src": "src"
+    "doc": "docs"
   }
 }
